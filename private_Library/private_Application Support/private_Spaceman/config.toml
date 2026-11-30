@@ -4,6 +4,25 @@ version = 1
 [settings]
 hud = true
 hud_style = "icons"
+layout = "columns"
+
+[shortcuts.bindings]
+"ctrl+alt+h" = "focus left"
+"alt+h" = "none"
+"ctrl+alt+j" = "focus down"
+"alt+j" = "none"
+"ctrl+alt+k" = "focus up"
+"alt+k" = "none"
+"ctrl+alt+l" = "focus right"
+"alt+l" = "none"
+"ctrl+alt+shift+h" = "move-direction left"
+"alt+shift+h" = "none"
+"ctrl+alt+shift+j" = "move-direction down"
+"alt+shift+j" = "none"
+"ctrl+alt+shift+k" = "move-direction up"
+"alt+shift+k" = "none"
+"ctrl+alt+shift+l" = "move-direction right"
+"alt+shift+l" = "none"
 
 # Workspaces - Monitors mapping
 [[workspaces]]
