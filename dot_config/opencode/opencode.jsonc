@@ -21,6 +21,18 @@
         "headers": {
           "Authorization": "Bearer {file:~/.config/opencode/executor/token}"
         }
+      },
+      "browse": {
+        "type": "local",
+        "command": [
+          "/Users/roman/.local/bin/browse",
+          "mcp"
+        ],
+        "cwd": "/Users/roman",
+        "pool": true,
+        "environment": {
+          "OPENCODE_BROWSER_RUNTIME": "auto-update"
+        }
       }
     }
   }
