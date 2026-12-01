@@ -18,16 +18,25 @@
     "wrap": "word"
   },
   "tabs": {
-    "mode": "off"
+    "mode": "off",
+    "layout": "horizontal"
   },
   "session": {
     "sidebar": "auto",
     "scrollbar": false,
-    "thinking": "hide"
+    "thinking": "hide",
+    "verbosity": "medium"
   },
   "animations": true,
   "mouse": true,
   "cursor": {
     "style": "line"
+  },
+  "prompt": {
+    "paste": "full"
+  },
+  "terminal": {
+    "title": true,
+    "copy": "select"
   }
 }
