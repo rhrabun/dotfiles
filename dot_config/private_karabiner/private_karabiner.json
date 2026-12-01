@@ -1678,7 +1678,7 @@
                         ]
                     },
                     {
-                        "description": "Hyper+A: arm AI layer",
+                        "description": "[disabled] Hyper+A: arm AI layer",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -1718,16 +1718,7 @@
                                 },
                                 "to": [
                                     {
-                                        "set_notification_message": {
-                                            "id": "layer",
-                                            "text": "AI"
-                                        }
-                                    },
-                                    {
-                                        "set_variable": {
-                                            "name": "ai_layer",
-                                            "value": 1
-                                        }
+                                        "key_code": "vk_none"
                                     }
                                 ],
                                 "type": "basic"
@@ -1735,7 +1726,7 @@
                         ]
                     },
                     {
-                        "description": "AI layer: F = Fix Grammar",
+                        "description": "[disabled] AI layer: F = Fix Grammar",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -1755,7 +1746,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'tinycast://command/fix-grammar'"
+                                        "shell_command": "true # open -g 'tinycast://command/fix-grammar'"
                                     },
                                     {
                                         "set_variable": {
@@ -1775,7 +1766,7 @@
                         ]
                     },
                     {
-                        "description": "AI layer: R = Rewrite",
+                        "description": "[disabled] AI layer: R = Rewrite",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -1795,7 +1786,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'tinycast://command/rewrite'"
+                                        "shell_command": "true # open -g 'tinycast://command/rewrite'"
                                     },
                                     {
                                         "set_variable": {
@@ -1815,7 +1806,7 @@
                         ]
                     },
                     {
-                        "description": "AI layer: S = Summarize",
+                        "description": "[disabled] AI layer: S = Summarize",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -1835,7 +1826,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'tinycast://command/summarize'"
+                                        "shell_command": "true # open -g 'tinycast://command/summarize'"
                                     },
                                     {
                                         "set_variable": {
@@ -1855,7 +1846,7 @@
                         ]
                     },
                     {
-                        "description": "AI layer: T = Translate",
+                        "description": "[disabled] AI layer: T = Translate",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -1875,7 +1866,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'tinycast://command/translate'"
+                                        "shell_command": "true # open -g 'tinycast://command/translate'"
                                     },
                                     {
                                         "set_variable": {
@@ -1895,7 +1886,7 @@
                         ]
                     },
                     {
-                        "description": "AI layer: Q = Quick AI",
+                        "description": "[disabled] AI layer: Q = Quick AI",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -1915,7 +1906,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open 'tinycast://command/ai-chat'"
+                                        "shell_command": "true # open 'tinycast://command/ai-chat'"
                                     },
                                     {
                                         "set_variable": {
@@ -1935,7 +1926,7 @@
                         ]
                     },
                     {
-                        "description": "AI layer: C = AI Chat window",
+                        "description": "[disabled] AI layer: C = AI Chat window",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -1955,7 +1946,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open 'tinycast://command/ai-chat-window'"
+                                        "shell_command": "true # open 'tinycast://command/ai-chat-window'"
                                     },
                                     {
                                         "set_variable": {
@@ -1995,7 +1986,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'tinycast://window-command/left-half'"
+                                        "shell_command": "open -g 'raycast://extensions/raycast/window-management/left-half'"
                                     }
                                 ],
                                 "type": "basic"
@@ -2023,7 +2014,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'tinycast://window-command/right-half'"
+                                        "shell_command": "open -g 'raycast://extensions/raycast/window-management/right-half'"
                                     }
                                 ],
                                 "type": "basic"
@@ -2051,7 +2042,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'tinycast://window-command/make-larger'"
+                                        "shell_command": "open -g 'raycast://extensions/raycast/window-management/make-larger'"
                                     }
                                 ],
                                 "type": "basic"
@@ -2079,7 +2070,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'tinycast://window-command/make-smaller'"
+                                        "shell_command": "open -g 'raycast://extensions/raycast/window-management/make-smaller'"
                                     }
                                 ],
                                 "type": "basic"
@@ -2107,7 +2098,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'tinycast://window-command/maximize'"
+                                        "shell_command": "open -g 'raycast://extensions/raycast/window-management/maximize'"
                                     }
                                 ],
                                 "type": "basic"
@@ -2135,7 +2126,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'tinycast://window-command/center'"
+                                        "shell_command": "open -g 'raycast://extensions/raycast/window-management/center'"
                                     }
                                 ],
                                 "type": "basic"
@@ -2163,7 +2154,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'tinycast://window-command/restore'"
+                                        "shell_command": "open -g 'raycast://extensions/raycast/window-management/restore'"
                                     }
                                 ],
                                 "type": "basic"
