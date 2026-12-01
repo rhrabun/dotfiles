@@ -8,8 +8,7 @@
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
   "buffer_font_fallbacks": [
-    "Cascadia Code",
-    "Fira Code"
+    "OpenMono"
   ],
   "line_ending": "prefer_lf",
   "outline_panel": {
@@ -80,21 +79,20 @@
     "model_parameters": [],
   },
   // Appearance
-  "buffer_font_family": "FiraCode Nerd Font",
+  "buffer_font_family": "OpenMono",
   "buffer_font_size": 16.0,
   "buffer_font_features": {
     "calt": true,
     "liga": true,
   },
-  "ui_font_family": "FiraCode Nerd Font",
+  "ui_font_family": "OpenMono",
   "ui_font_size": 15,
   "terminal": {
     "font_fallbacks": [
-      "Cascadia Mono",
-      "Fira Mono"
+      "OpenMono"
     ],
     "font_size": 15.0,
-    "font_family": "FiraCode Nerd Font Mono",
+    "font_family": "OpenMono Nerd",
   },
   "icon_theme": {
     "mode": "system",

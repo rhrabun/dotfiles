@@ -3,7 +3,7 @@ ui_scale = 0.9
 
 [shell]
 polkit_agent = true
-font_family = "Inter"
+font_family = "OpenMono"
 
 [bar.default]
 smart_auto_hide = true

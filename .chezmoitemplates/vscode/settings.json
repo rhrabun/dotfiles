@@ -12,14 +12,14 @@
   "security.workspace.trust.untrustedFiles": "open",
   // Visual
   "editor.fontSize": 16,
-  "editor.fontFamily": "'FiraCode Nerd Font', 'Cascadia Code', 'Fira Code'",
+  "editor.fontFamily": "'OpenMono'",
   "editor.fontLigatures": true,
   "chat.fontSize": 16,
-  "chat.fontFamily": "'FiraCode Nerd Font', 'Cascadia Code', 'Fira Code'",
+  "chat.fontFamily": "'OpenMono'",
   "chat.editor.fontSize": 16,
-  "chat.editor.fontFamily": "'FiraCode Nerd Font Mono', 'Cascadia Mono', 'Fira Mono'",
+  "chat.editor.fontFamily": "'OpenMono Nerd'",
   "terminal.integrated.fontSize": 15,
-  "terminal.integrated.fontFamily": "'FiraCode Nerd Font Mono', 'Cascadia Mono', 'Fira Mono'",
+  "terminal.integrated.fontFamily": "'OpenMono Nerd'",
   "window.customTitleBarVisibility": "auto",
   "window.autoDetectColorScheme": true,
   "workbench.colorTheme": "Catppuccin Frappé",
@@ -373,5 +373,5 @@
       "commands": [ "workbench.actions.view.problems" ],
       "when": "workbench.panel.markers.view.active"
     },
-  ],
+  ]
 }
