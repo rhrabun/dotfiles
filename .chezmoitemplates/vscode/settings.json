@@ -13,6 +13,7 @@
   // Visual
   "editor.fontSize": 16,
   "editor.fontFamily": "'OpenMono'",
+  "editor.fontWeight": "500",
   "editor.fontLigatures": true,
   "chat.fontSize": 16,
   "chat.fontFamily": "'OpenMono'",
@@ -20,6 +21,8 @@
   "chat.editor.fontFamily": "'OpenMono Nerd'",
   "terminal.integrated.fontSize": 15,
   "terminal.integrated.fontFamily": "'OpenMono Nerd'",
+  "terminal.integrated.fontWeight": "700",
+  "terminal.integrated.fontWeightBold": "700",
   "window.customTitleBarVisibility": "auto",
   "window.autoDetectColorScheme": true,
   "workbench.colorTheme": "Catppuccin Frappé",

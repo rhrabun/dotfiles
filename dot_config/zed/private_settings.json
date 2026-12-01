@@ -80,6 +80,7 @@
   },
   // Appearance
   "buffer_font_family": "OpenMono",
+  "buffer_font_weight": 500,
   "buffer_font_size": 16.0,
   "buffer_font_features": {
     "calt": true,
