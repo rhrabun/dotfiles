@@ -27,4 +27,4 @@ rex.bind("ctrl+alt+l", "session.next")
 rex.bind("ctrl+alt+h", "session.previous")
 
 -- Zellij-style modes
-require("modes")
+-- require("modes") -- Zellij-style modes disabled
