@@ -4,7 +4,7 @@ version = 1
 [settings]
 hud = true
 hud_style = "icons"
-layout = "columns"
+menu_bar_icon = "compact"
 
 [shortcuts.bindings]
 "ctrl+alt+h" = "focus left"
