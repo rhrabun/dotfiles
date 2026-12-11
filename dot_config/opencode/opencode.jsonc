@@ -17,10 +17,7 @@
       },
       "executor": {
         "type": "remote",
-        "url": "{file:~/.config/opencode/executor/url}",
-        "headers": {
-          "Authorization": "Bearer {file:~/.config/opencode/executor/token}"
-        }
+        "url": "{file:~/.config/opencode/executor/url}"
       },
       "browse": {
         "type": "local",
