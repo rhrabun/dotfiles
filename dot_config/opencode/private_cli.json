@@ -4,6 +4,10 @@
     "name": "catppuccin",
     "mode": "system"
   },
+  "plugins": [
+    "./tui-plugins/opencode-rex",
+    "-opencode.notifications"
+  ],
   "keybinds": {
     "agent.cycle": "tab",
     "diff.open": "ctrl+shift+d",
@@ -36,7 +40,7 @@
     "paste": "full"
   },
   "terminal": {
-    "title": true,
+    "title": false,
     "copy": "select"
   }
 }
