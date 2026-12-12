@@ -12,7 +12,11 @@
     "agent.cycle": "tab",
     "diff.open": "ctrl+shift+d",
     "model.list": "ctrl+shift+m",
-    "prompt.skills": "ctrl+shift+s"
+    "opencode.settings": "ctrl+shift+p",
+    "prompt.skills": "ctrl+s",
+    "session.aside": "ctrl+b",
+    "session.background": "none",
+    "session.list": "ctrl+shift+s"
   },
   "scroll": {
     "acceleration": false,
