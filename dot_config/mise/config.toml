@@ -3,6 +3,8 @@ minimum_release_age = "7d"
 not_found_auto_install = false
 tool_update.global_auto = true
 locked_verify_provenance = true
+cache_prune_age = "15d"
+download_cache_max_size = "2GiB"
 
 [tools]
 gh = "latest"
