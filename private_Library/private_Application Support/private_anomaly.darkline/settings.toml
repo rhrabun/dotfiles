@@ -1,0 +1,15 @@
+version = 1
+recent-files = false
+reopen-documents = false
+auto-save = true
+theme-color = "harbor"
+
+[updates]
+download = false
+install = "ask"
+
+[shortcuts.macos]
+toggle-sidebar = "mod+alt+s"
+
+[toolbar]
+tools = ["highlight", "note", "draw", "edit-text", "text-box", "sign", "stamps", "show-hidden-text"]
