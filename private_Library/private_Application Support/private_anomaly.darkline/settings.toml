@@ -3,6 +3,7 @@ recent-files = false
 reopen-documents = false
 auto-save = true
 theme-color = "harbor"
+auto-ocr = false
 
 [updates]
 download = false
