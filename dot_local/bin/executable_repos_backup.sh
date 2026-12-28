@@ -7,7 +7,7 @@
 # @raycast.mode fullOutput
 # @raycast.packageName dotfiles
 
-ROOT="${1:-$HOME/code}"
+ROOT="${1:-$HOME/projects}"
 REMOTE="backup"
 EXTRA_REPOS=( "$HOME/.local/share/chezmoi" "$HOME/.agents" )
 
