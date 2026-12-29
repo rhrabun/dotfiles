@@ -1820,6 +1820,46 @@
                         ]
                     },
                     {
+                        "description": "AI layer: E = Explain",
+                        "manipulators": [
+                            {
+                                "conditions": [
+                                    {
+                                        "name": "ai_layer",
+                                        "type": "variable_if",
+                                        "value": 1
+                                    }
+                                ],
+                                "from": {
+                                    "key_code": "e",
+                                    "modifiers": {
+                                        "optional": [
+                                            "any"
+                                        ]
+                                    }
+                                },
+                                "to": [
+                                    {
+                                        "shell_command": "/Users/roman/.local/bin/switchblade ctl run 'ext:ai/explain'"
+                                    },
+                                    {
+                                        "set_variable": {
+                                            "name": "ai_layer",
+                                            "value": 0
+                                        }
+                                    },
+                                    {
+                                        "set_notification_message": {
+                                            "id": "layer",
+                                            "text": ""
+                                        }
+                                    }
+                                ],
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
                         "description": "AI layer: Q = Quick AI",
                         "manipulators": [
                             {
