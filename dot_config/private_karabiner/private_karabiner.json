@@ -1860,7 +1860,7 @@
                         ]
                     },
                     {
-                        "description": "AI layer: Q = Quick AI",
+                        "description": "AI layer: S = Make Shorter",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -1871,7 +1871,7 @@
                                     }
                                 ],
                                 "from": {
-                                    "key_code": "q",
+                                    "key_code": "s",
                                     "modifiers": {
                                         "optional": [
                                             "any"
@@ -1880,7 +1880,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open 'switchblade://command/chat'"
+                                        "shell_command": "/Users/roman/.local/bin/switchblade ctl run 'ext:ai/make-shorter'"
                                     },
                                     {
                                         "set_variable": {
@@ -1900,7 +1900,7 @@
                         ]
                     },
                     {
-                        "description": "AI layer: C = AI Chat window",
+                        "description": "AI layer: C = AI Chat",
                         "manipulators": [
                             {
                                 "conditions": [
