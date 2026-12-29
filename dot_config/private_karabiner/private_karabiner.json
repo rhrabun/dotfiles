@@ -1718,7 +1718,7 @@
                         ]
                     },
                     {
-                        "description": "[disabled] Hyper+A: arm AI layer",
+                        "description": "Hyper+A: arm AI layer",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -1746,6 +1746,11 @@
                                         "name": "files_layer",
                                         "type": "variable_if",
                                         "value": 0
+                                    },
+                                    {
+                                        "name": "ai_layer",
+                                        "type": "variable_if",
+                                        "value": 0
                                     }
                                 ],
                                 "from": {
@@ -1758,7 +1763,16 @@
                                 },
                                 "to": [
                                     {
-                                        "key_code": "vk_none"
+                                        "set_notification_message": {
+                                            "id": "layer",
+                                            "text": "AI"
+                                        }
+                                    },
+                                    {
+                                        "set_variable": {
+                                            "name": "ai_layer",
+                                            "value": 1
+                                        }
                                     }
                                 ],
                                 "type": "basic"
@@ -1766,7 +1780,7 @@
                         ]
                     },
                     {
-                        "description": "[disabled] AI layer: F = Fix Grammar",
+                        "description": "AI layer: F = Fix Grammar",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -1786,7 +1800,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "true # open -g 'tinycast://command/fix-grammar'"
+                                        "shell_command": "/Users/roman/.local/bin/switchblade ctl run 'ext:ai/fix-spelling-grammar'"
                                     },
                                     {
                                         "set_variable": {
@@ -1806,87 +1820,7 @@
                         ]
                     },
                     {
-                        "description": "[disabled] AI layer: R = Rewrite",
-                        "manipulators": [
-                            {
-                                "conditions": [
-                                    {
-                                        "name": "ai_layer",
-                                        "type": "variable_if",
-                                        "value": 1
-                                    }
-                                ],
-                                "from": {
-                                    "key_code": "r",
-                                    "modifiers": {
-                                        "optional": [
-                                            "any"
-                                        ]
-                                    }
-                                },
-                                "to": [
-                                    {
-                                        "shell_command": "true # open -g 'tinycast://command/rewrite'"
-                                    },
-                                    {
-                                        "set_variable": {
-                                            "name": "ai_layer",
-                                            "value": 0
-                                        }
-                                    },
-                                    {
-                                        "set_notification_message": {
-                                            "id": "layer",
-                                            "text": ""
-                                        }
-                                    }
-                                ],
-                                "type": "basic"
-                            }
-                        ]
-                    },
-                    {
-                        "description": "[disabled] AI layer: S = Summarize",
-                        "manipulators": [
-                            {
-                                "conditions": [
-                                    {
-                                        "name": "ai_layer",
-                                        "type": "variable_if",
-                                        "value": 1
-                                    }
-                                ],
-                                "from": {
-                                    "key_code": "s",
-                                    "modifiers": {
-                                        "optional": [
-                                            "any"
-                                        ]
-                                    }
-                                },
-                                "to": [
-                                    {
-                                        "shell_command": "true # open -g 'tinycast://command/summarize'"
-                                    },
-                                    {
-                                        "set_variable": {
-                                            "name": "ai_layer",
-                                            "value": 0
-                                        }
-                                    },
-                                    {
-                                        "set_notification_message": {
-                                            "id": "layer",
-                                            "text": ""
-                                        }
-                                    }
-                                ],
-                                "type": "basic"
-                            }
-                        ]
-                    },
-                    {
-                        "description": "[disabled] AI layer: T = Translate",
+                        "description": "AI layer: T = Translate",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -1906,7 +1840,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "true # open -g 'tinycast://command/translate'"
+                                        "shell_command": "open 'switchblade://command/translate'"
                                     },
                                     {
                                         "set_variable": {
@@ -1926,7 +1860,7 @@
                         ]
                     },
                     {
-                        "description": "[disabled] AI layer: Q = Quick AI",
+                        "description": "AI layer: Q = Quick AI",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -1946,7 +1880,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "true # open 'tinycast://command/ai-chat'"
+                                        "shell_command": "open 'switchblade://command/chat'"
                                     },
                                     {
                                         "set_variable": {
@@ -1966,7 +1900,7 @@
                         ]
                     },
                     {
-                        "description": "[disabled] AI layer: C = AI Chat window",
+                        "description": "AI layer: C = AI Chat window",
                         "manipulators": [
                             {
                                 "conditions": [
@@ -1986,7 +1920,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "true # open 'tinycast://command/ai-chat-window'"
+                                        "shell_command": "open 'switchblade://command/chat'"
                                     },
                                     {
                                         "set_variable": {
@@ -2026,7 +1960,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'raycast://extensions/raycast/window-management/left-half'"
+                                        "shell_command": "open -g 'switchblade://command/window_left_half'"
                                     }
                                 ],
                                 "type": "basic"
@@ -2054,7 +1988,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'raycast://extensions/raycast/window-management/right-half'"
+                                        "shell_command": "open -g 'switchblade://command/window_right_half'"
                                     }
                                 ],
                                 "type": "basic"
@@ -2082,7 +2016,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'raycast://extensions/raycast/window-management/make-larger'"
+                                        "shell_command": "open -g 'switchblade://command/window_make_larger'"
                                     }
                                 ],
                                 "type": "basic"
@@ -2110,7 +2044,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'raycast://extensions/raycast/window-management/make-smaller'"
+                                        "shell_command": "open -g 'switchblade://command/window_make_smaller'"
                                     }
                                 ],
                                 "type": "basic"
@@ -2138,7 +2072,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'raycast://extensions/raycast/window-management/maximize'"
+                                        "shell_command": "open -g 'switchblade://command/window_maximize'"
                                     }
                                 ],
                                 "type": "basic"
@@ -2166,7 +2100,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'raycast://extensions/raycast/window-management/center'"
+                                        "shell_command": "open -g 'switchblade://command/window_center'"
                                     }
                                 ],
                                 "type": "basic"
@@ -2194,7 +2128,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open -g 'raycast://extensions/raycast/window-management/restore'"
+                                        "shell_command": "open -g 'switchblade://command/window_restore'"
                                     }
                                 ],
                                 "type": "basic"
