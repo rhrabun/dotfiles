@@ -1,0 +1,27 @@
+# switchblade-overrides v2
+P	cmd:search_files	0
+A	gfn	app:/Applications/GeForceNOW.app
+A	book	app:/Applications/calibre.app
+A	f	cmd:search_files
+X	app:/System/Library/CoreServices/Applications/Expansion Slot Utility.app
+H	cmd:lock_screen	9	37	⌃⌘L
+H	cmd:edit_quicklinks	9	12	⌃⌘Q
+H	cmd:snippets	9	1	⌃⌘S
+H	cmd:clipboard	9	9	⌃⌘V
+H	cmd:emoji	1	47	⌘.
+K	opt+space
+B	0
+MN	1
+N	velvet
+Z	large
+AM	opencode-go/gpt-6-luna
+CT	0
+CS	0
+R	0
+F	1
+T	1
+GM	1
+FB	cmd:chat
+FB	ql:perplexity
+FB	ql:grok
+FB	ql:google3

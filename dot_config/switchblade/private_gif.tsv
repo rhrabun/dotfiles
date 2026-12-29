@@ -1,0 +1,5 @@
+# Switchblade GIF settings: one key, a tab, then its value.
+# library: the GIF folder (a flat folder of .gif files, or a clone of github.com/anomalyco/gifs).
+# max_kb: the size each conversion shrinks under (2048 keeps GIFs inline in Slack).
+#library	~/Pictures/gifs
+#max_kb	2048
