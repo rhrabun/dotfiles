@@ -1,8 +1,10 @@
 # switchblade-overrides v2
-P	cmd:search_files	0
+P	cmd:schedule	0
+P	cmd:search_files	1
 A	gfn	app:/Applications/GeForceNOW.app
 A	book	app:/Applications/calibre.app
 A	f	cmd:search_files
+A	disk space	cmd:storage
 X	app:/System/Library/CoreServices/Applications/Expansion Slot Utility.app
 H	cmd:lock_screen	9	37	⌃⌘L
 H	cmd:edit_quicklinks	9	12	⌃⌘Q
@@ -18,6 +20,7 @@ Z	large
 AM	opencode-go/gpt-6-luna
 CT	0
 CS	0
+FS	0
 R	0
 F	1
 T	1

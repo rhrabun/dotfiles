@@ -41,8 +41,3 @@ Library
 {{- if ne .chezmoi.os "windows" }}
 .AppData
 {{- end }}
-
-# Switchblade private/local files
-.config/switchblade/weather.tsv
-.config/switchblade/opencode.password
-.config/switchblade/.DS_Store
