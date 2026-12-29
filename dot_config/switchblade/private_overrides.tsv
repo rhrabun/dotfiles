@@ -9,6 +9,7 @@ H	cmd:edit_quicklinks	9	12	⌃⌘Q
 H	cmd:snippets	9	1	⌃⌘S
 H	cmd:clipboard	9	9	⌃⌘V
 H	cmd:emoji	1	47	⌘.
+H	cmd:translate	9	17	⌃⌘T
 K	opt+space
 B	0
 MN	1

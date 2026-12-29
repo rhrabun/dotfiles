@@ -1820,46 +1820,6 @@
                         ]
                     },
                     {
-                        "description": "AI layer: T = Translate",
-                        "manipulators": [
-                            {
-                                "conditions": [
-                                    {
-                                        "name": "ai_layer",
-                                        "type": "variable_if",
-                                        "value": 1
-                                    }
-                                ],
-                                "from": {
-                                    "key_code": "t",
-                                    "modifiers": {
-                                        "optional": [
-                                            "any"
-                                        ]
-                                    }
-                                },
-                                "to": [
-                                    {
-                                        "shell_command": "open 'switchblade://command/translate'"
-                                    },
-                                    {
-                                        "set_variable": {
-                                            "name": "ai_layer",
-                                            "value": 0
-                                        }
-                                    },
-                                    {
-                                        "set_notification_message": {
-                                            "id": "layer",
-                                            "text": ""
-                                        }
-                                    }
-                                ],
-                                "type": "basic"
-                            }
-                        ]
-                    },
-                    {
                         "description": "AI layer: Q = Quick AI",
                         "manipulators": [
                             {
