@@ -1,6 +1,8 @@
 # switchblade-overrides v2
 P	cmd:schedule	0
 P	cmd:search_files	1
+P	ql:grok	2
+P	ql:perplexity	3
 A	gfn	app:/Applications/GeForceNOW.app
 A	book	app:/Applications/calibre.app
 A	f	cmd:search_files
@@ -19,12 +21,14 @@ N	velvet
 Z	large
 AM	opencode-go/gpt-6-luna
 CT	0
+WC	displays
 CS	0
 FS	0
+DC	EUR
 R	0
 F	1
+L	1
 T	1
-GM	1
 FB	cmd:chat
 FB	ql:perplexity
 FB	ql:grok
