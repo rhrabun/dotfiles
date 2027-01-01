@@ -27,10 +27,10 @@
       "browse": {
         "type": "local",
         "command": [
-          "/Users/roman/.local/bin/browse",
+          "{env:HOME}/.local/bin/browse",
           "mcp"
         ],
-        "cwd": "/Users/roman",
+        "cwd": "{env:HOME}",
         "pool": true,
         "environment": {
           "OPENCODE_BROWSER_RUNTIME": "auto-update"
