@@ -1214,46 +1214,6 @@
                         ]
                     },
                     {
-                        "description": "Apps layer: J = Journal",
-                        "manipulators": [
-                            {
-                                "conditions": [
-                                    {
-                                        "name": "apps_layer",
-                                        "type": "variable_if",
-                                        "value": 1
-                                    }
-                                ],
-                                "from": {
-                                    "key_code": "j",
-                                    "modifiers": {
-                                        "optional": [
-                                            "any"
-                                        ]
-                                    }
-                                },
-                                "to": [
-                                    {
-                                        "shell_command": "open -a 'Journal'"
-                                    },
-                                    {
-                                        "set_variable": {
-                                            "name": "apps_layer",
-                                            "value": 0
-                                        }
-                                    },
-                                    {
-                                        "set_notification_message": {
-                                            "id": "layer",
-                                            "text": ""
-                                        }
-                                    }
-                                ],
-                                "type": "basic"
-                            }
-                        ]
-                    },
-                    {
                         "description": "Apps layer: M = Spotify",
                         "manipulators": [
                             {
@@ -1941,7 +1901,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open '/Users/roman/Pictures'"
+                                        "shell_command": "open \"$HOME/Pictures\""
                                     },
                                     {
                                         "set_variable": {
@@ -1981,7 +1941,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open '/Users/roman/Downloads'"
+                                        "shell_command": "open \"$HOME/Downloads\""
                                     },
                                     {
                                         "set_variable": {
@@ -2021,7 +1981,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open '/Users/roman/My Drive'"
+                                        "shell_command": "open \"$HOME/My Drive\""
                                     },
                                     {
                                         "set_variable": {
@@ -2061,7 +2021,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "open '/Users/roman/Library/Mobile Documents/com~apple~CloudDocs/'"
+                                        "shell_command": "open \"$HOME/Library/Mobile Documents/com~apple~CloudDocs/\""
                                     },
                                     {
                                         "set_variable": {
@@ -2203,7 +2163,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "/Users/roman/.local/bin/switchblade ctl run 'ext:ai/fix-spelling-grammar'"
+                                        "shell_command": "\"$HOME/.local/bin/switchblade\" ctl run 'ext:ai/fix-spelling-grammar'"
                                     },
                                     {
                                         "set_variable": {
@@ -2243,7 +2203,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "/Users/roman/.local/bin/switchblade ctl run 'ext:ai/explain'"
+                                        "shell_command": "\"$HOME/.local/bin/switchblade\" ctl run 'ext:ai/explain'"
                                     },
                                     {
                                         "set_variable": {
@@ -2283,7 +2243,7 @@
                                 },
                                 "to": [
                                     {
-                                        "shell_command": "/Users/roman/.local/bin/switchblade ctl run 'ext:ai/make-shorter'"
+                                        "shell_command": "\"$HOME/.local/bin/switchblade\" ctl run 'ext:ai/make-shorter'"
                                     },
                                     {
                                         "set_variable": {
