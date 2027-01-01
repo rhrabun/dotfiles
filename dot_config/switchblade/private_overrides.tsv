@@ -8,12 +8,33 @@ A	book	app:/Applications/calibre.app
 A	f	cmd:search_files
 A	disk space	cmd:storage
 X	app:/System/Library/CoreServices/Applications/Expansion Slot Utility.app
+X	app:/System/Library/CoreServices/Applications/About This Mac.app
+X	app:/System/Applications/Automator.app
+X	app:/System/Applications/Utilities/Bluetooth File Exchange.app
+X	app:/System/Applications/Books.app
+X	app:/System/Applications/Utilities/Console.app
+X	app:/System/Library/CoreServices/Applications/Desk View.app
+X	app:/System/Applications/Utilities/Digital Color Meter.app
+X	app:/System/Library/CoreServices/Applications/DVD Player.app
+X	app:/System/Applications/Freeform.app
+X	app:/System/Applications/Utilities/VoiceOver Utility.app
+X	app:/System/Applications/TV.app
+X	app:/System/Applications/Tips.app
+X	app:/System/Library/CoreServices/Applications/Ticket Viewer.app
+X	app:/System/Applications/Stickies.app
+X	app:/System/Applications/Siri AI.app
+X	app:/System/Applications/Podcasts.app
+X	app:/System/Applications/Image Playground.app
+X	app:/System/Applications/Games.app
+X	app:/System/Library/CoreServices/Applications/Folder Actions Setup.app
 H	cmd:lock_screen	9	37	⌃⌘L
 H	cmd:edit_quicklinks	9	12	⌃⌘Q
 H	cmd:snippets	9	1	⌃⌘S
 H	cmd:clipboard	9	9	⌃⌘V
 H	cmd:emoji	1	47	⌘.
 H	cmd:translate	9	17	⌃⌘T
+H	cmd:audio_next_output	9	31	⌃⌘O
+H	cmd:audio_next_input	9	34	⌃⌘I
 K	opt+space
 B	0
 MN	1
